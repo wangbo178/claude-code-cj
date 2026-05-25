@@ -49,6 +49,7 @@ bash setup.sh
 | **document-skills** | anthropic-agent-skills | 文档处理技能（PDF/Word/Excel 等） |
 | **example-skills** | anthropic-agent-skills | 示例技能集（技能开发参考） |
 | **claude-api** | anthropic-agent-skills | Claude API / Anthropic SDK 开发、调试和优化 |
+| **frontend-design** | anthropic-agent-skills | 前端界面设计，生成生产级前端界面 |
 
 ### 自定义技能
 
@@ -119,6 +120,11 @@ bash setup.sh
 - **适用场景**: 开发使用 Claude API 的应用
 - **亮点**: 自动处理 prompt caching、模型迁移等
 
+
+### 12. frontend-design (前端界面设计)
+- **功能**: 创建独特的、生产级前端界面，包含完整的 HTML/CSS/JS 代码
+- **适用场景**: 需要快速生成高质量前端页面、Landing Page、Dashboard 等
+- **亮点**: 自动输出可直接使用的完整前端代码，涵盖设计、交互和响应式布局
 ---
 
 ## 插件市场来源
@@ -157,6 +163,7 @@ bash setup.sh
 /plugin install document-skills@anthropic-agent-skills
 /plugin install example-skills@anthropic-agent-skills
 /plugin install claude-api@anthropic-agent-skills
+/plugin install frontend-design@anthropic-agent-skills
 ```
 
 ### 3. 安装自定义技能

@@ -56,7 +56,7 @@ for plugin in \
     "context7@claude-plugins-official" \
     "document-skills@anthropic-agent-skills" \
     "example-skills@anthropic-agent-skills" \
-    "claude-api@anthropic-agent-skills"; do
+    "claude-api@anthropic-agent-skills" \n    "frontend-design@anthropic-agent-skills"; do
     echo "  安装: $plugin"
     claude plugin install "$plugin" 2>/dev/null || echo "  警告: $plugin 安装可能失败，跳过..."
 done

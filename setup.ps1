@@ -58,7 +58,8 @@ $plugins = @(
     "context7@claude-plugins-official",
     "document-skills@anthropic-agent-skills",
     "example-skills@anthropic-agent-skills",
-    "claude-api@anthropic-agent-skills"
+    "claude-api@anthropic-agent-skills",
+    "frontend-design@anthropic-agent-skills"
 )
 
 foreach ($plugin in $plugins) {
